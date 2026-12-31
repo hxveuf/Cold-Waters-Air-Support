@@ -1,0 +1,12 @@
+# build intermediates
+obj/
+*.user
+*.suo
+
+# build output: ignore everything except the prebuilt plugin DLL shipped in the repo
+bin/*
+!bin/AirSupport.dll
+
+# local tooling
+.vs/
+.idea/
